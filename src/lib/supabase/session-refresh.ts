@@ -7,7 +7,13 @@ import type { Database } from "./database";
 export async function refreshSession(request: NextRequest) {
   let response = NextResponse.next({ request });
   const config = serverConfig();
-  if (!config.ok || !request.cookies.getAll().some(({ name }) => /^sb-.+-auth-token(?:\.\d+)?$/.test(name))) return response;
+  if (
+    !config.ok ||
+    !request.cookies
+      .getAll()
+      .some(({ name }) => /^sb-.+-auth-token(?:\.\d+)?$/.test(name))
+  )
+    return response;
   const client = createServerClient<Database>(config.url, config.key, {
     cookies: {
       getAll: () => request.cookies.getAll(),
@@ -15,13 +21,16 @@ export async function refreshSession(request: NextRequest) {
         for (const { name, value } of updates) request.cookies.set(name, value);
         const previous = response;
         response = NextResponse.next({ request });
-        for (const cookie of previous.cookies.getAll()) response.cookies.set(cookie);
+        for (const cookie of previous.cookies.getAll())
+          response.cookies.set(cookie);
         for (const name of ["cache-control", "expires", "pragma"]) {
           const value = previous.headers.get(name);
           if (value) response.headers.set(name, value);
         }
-        for (const { name, value, options } of updates) response.cookies.set(name, value, options);
-        for (const [name, value] of Object.entries(headers ?? {})) response.headers.set(name, value);
+        for (const { name, value, options } of updates)
+          response.cookies.set(name, value, options);
+        for (const [name, value] of Object.entries(headers ?? {}))
+          response.headers.set(name, value);
       },
     },
   });

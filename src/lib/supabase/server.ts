@@ -10,7 +10,14 @@ export async function serverClient() {
   if (!config.ok) return null;
   const jar = await cookies();
   return createServerClient<Database>(config.url, config.key, {
-    cookies: { getAll: () => jar.getAll(), setAll: () => { /* RSC cannot mutate the outgoing response. */ } },
-    global: { fetch: (input, init) => fetch(input, { ...init, cache: "no-store" }) },
+    cookies: {
+      getAll: () => jar.getAll(),
+      setAll: () => {
+        /* RSC cannot mutate the outgoing response. */
+      },
+    },
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, cache: "no-store" }),
+    },
   });
 }
