@@ -1,0 +1,46 @@
+{
+  "name": "seczero",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/next.mjs dev --hostname 127.0.0.1",
+    "build": "node scripts/next.mjs build",
+    "start": "node scripts/next.mjs start --hostname 127.0.0.1",
+    "typecheck": "node scripts/next.mjs typegen && tsc --noEmit",
+    "lint": "eslint src scripts tests *.mjs *.ts --max-warnings 0",
+    "test:e2e": "playwright test",
+    "check:supabase": "node scripts/check-supabase.mjs",
+    "check:repo": "node scripts/verify-repository.mjs",
+    "format:check": "prettier --check src scripts tests *.mjs *.ts package.json tsconfig.json",
+    "verify": "npm run check:repo && npm run typecheck && npm run lint && npm run format:check && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "@supabase/ssr": "0.12.7",
+    "@supabase/supabase-js": "^2",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4",
+    "@playwright/test": "^1",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "@eslint/js": "^10",
+    "@next/eslint-plugin-next": "16.5.0",
+    "typescript-eslint": "^8",
+    "globals": "^17",
+    "prettier": "^3",
+    "postcss": "^8",
+    "tailwindcss": "^4",
+    "typescript": "~5.9.3"
+  }
+}

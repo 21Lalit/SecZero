@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 42" role="img" aria-labelledby="title">
+  <title id="title">SecZero</title>
+  <g fill="none" stroke="#292735" stroke-width="4.4" stroke-linejoin="round">
+    <path d="m4 22 14-14h14L18 22H4zm9 12 14-14h14L27 34H13z"/>
+  </g>
+  <g fill="none" stroke="#22212b" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 12c-2-2-5-3-8-2-5 0-8 3-7 7 1 5 8 5 12 7 4 2 4 6 1 8-4 3-11 2-15-1"/>
+    <path d="M75 25h14c0-5-3-8-7-8-5 0-8 4-8 9 0 5 3 8 8 8 3 0 5-1 7-3"/>
+    <path d="M108 19c-2-2-5-2-7-2-5 1-7 4-7 9 0 5 3 8 8 8 3 0 5-1 6-3"/>
+    <path d="M114 10h16l-17 23h18"/>
+    <path d="M137 25h14c0-5-3-8-7-8-5 0-8 4-8 9 0 5 3 8 8 8 3 0 5-1 7-3"/>
+    <path d="M157 18v15m0-9c2-5 5-7 9-7"/>
+    <ellipse cx="177" cy="25.5" rx="7.6" ry="8.4"/>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+# Foundation preflight
+
+The checkout arrived with the two Phase 1 root specifications and the `design/phase-01` and `docs/phase-01` trees. Git reported an unborn `main` branch tracking a missing `origin/main` ref. A remote named `origin` existed. No app, package manifest, lockfile, checked-in project instructions such as `AGENTS.md`, or environment file was present. The local repo had no committed baseline.
+
+## Inputs reviewed
+
+| Input | Finding | Phase 2 decision |
+| --- | --- | --- |
+| [Master blueprint](../../SecZero_Complete_Project_Blueprint.md) and [Phase 1 specification](../../SecZero_Phase_01_Codex_Instructions.md) | The blueprint contains the original ten phases. Section 22 puts shared foundations and a real development database connection in Phase 2. | Work in the existing root. Keep the storefront light in every route group. |
+| [Acceptance checklist](../phase-01/acceptance-checklist.md) and [verification report](../phase-01/verification-report.md) | The historical checklist records 13 PASS. Its browser JSON records 167 previews checked at seven widths with zero page exceptions and zero document-level overflow findings. There are 27 screenshot files. | Inherit the verified design decisions. Run independent framework, visual and connectivity tests for this application. |
+| [Inventory](../phase-01/route-inventory.csv) and [handoff](../phase-01/phase-02-handoff.md) | The CSV contains 165 required destinations, two design-review tools and five optional/deferred concepts. The route records distinguish public, customer-owner, admin and run-owner access. | Carry the URL and access mappings into the [foundation route map](route-foundation.md). |
+| [Component inventory](../phase-01/components.md), [tokens](../phase-01/design-tokens.json) and [token CSS](../../design/phase-01/tokens.css) | The approved design already supplies semantic colors, fluid type, spacing, grid, radii and motion. The recorded token comparison found zero mismatches. | Reuse token properties and the shared wordmark. Only the primitives consumed by this phase need implementation. |
+| [Prototype](../../design/phase-01/index.html), catalogue, UI, interaction and style sources | The offline entry loads two stylesheets and nine classic scripts. The six fictional products, seeded bag and account, admin and privacy demos all belong to that prototype. | Carry product descriptions and licensed artwork forward as display fixtures. Keep the stateful prototype separate. |
+| [Desktop home](../phase-01/evidence/home-1440.png), [mobile home](../phase-01/evidence/home-390.png) and [Security Center](../phase-01/evidence/security-center-1440.png) | Desktop places the headphone image beside the editorial text. Mobile places the image after the text, with a compact wordmark and utility header. The education view shares a white canvas, lavender panel and blue action treatment. | Preserve the editorial structure and light visual language. Give each foundation affordance a real destination or clear forthcoming label. |
+
+## Preservation and outstanding inputs
+
+The [SHA-256 manifest](evidence/phase-01-hashes.json) records all 72 inherited files with workspace-relative paths and byte counts. It includes both root inputs, the 20 prototype files, 18 primary design documents and 32 evidence files. The captured blueprint digest is `dbf98ba24fb75501dec081f098f6288c47bc915fa13829b145b28ecb174bd122`. Use the manifest to detect unintended edits before handoff.
+
+The specified Phase 1 inputs were present. A distinction relevant to handoff is that the prototype has explicit `#/404` and `#/error` design specimens; the framework uses a not-found response and a segment error boundary. The prototype's optional review and learning rows carry no production approval. Owner biography and media rights for replacement photographs, provider selection and real catalogue/policy values remain open. The current illustrations and fixed INR examples provide the foundation data.
+
+Preflight used Windows NT 10.0.26200, Windows PowerShell 5.1.26100.9818 and Git 2.53.0.windows.1. The system Node was 20.11.1. Docker's executable was present and the Supabase CLI was absent from PATH. The selected Node runtime, exact dependency versions, package checks and service availability are recorded separately in [toolchain](toolchain.md) and [development connectivity](environment-and-supabase.md). The presence of a Docker executable alone establishes neither a running engine nor a disposable SecZero database.

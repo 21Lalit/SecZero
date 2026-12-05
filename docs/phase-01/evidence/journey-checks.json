@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Gallery links every concrete route",
+    "result": "PASS"
+  },
+  {
+    "name": "Purchase, filters, cart quantities, mock order snapshot and history",
+    "result": "PASS"
+  },
+  {
+    "name": "Tour Back, Next, Skip, replay, incident, remediation and retest",
+    "result": "PASS"
+  },
+  {
+    "name": "Registration, camera denial, upload confirmation, replace, cancel, delete",
+    "result": "PASS"
+  },
+  {
+    "name": "Camera, reveal, explicit submission, exact sample receipt, deletion, permission retained",
+    "result": "PASS"
+  },
+  {
+    "name": "Alternative services and unsupported/unknown branches",
+    "result": "PASS"
+  },
+  {
+    "name": "Cookie consent and persistent settings entry",
+    "result": "PASS"
+  },
+  {
+    "name": "Order ownership incident and return",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin event filter, source detail, remediation, audit and retest",
+    "result": "PASS"
+  },
+  {
+    "name": "Admin product create, edit and delete with audit",
+    "result": "PASS"
+  },
+  {
+    "name": "Mobile keyboard skip, menu, Escape, focus return and route focus",
+    "result": "PASS"
+  },
+  {
+    "name": "Native tour keyboard and arrow-key tabs",
+    "result": "PASS"
+  },
+  {
+    "name": "Product assets resolve, including the gallery detail",
+    "result": "PASS"
+  },
+  {
+    "name": "Validation correction, failure retry, expired session and access denied",
+    "result": "PASS"
+  },
+  {
+    "name": "Search, empty collection recovery and sold-out item",
+    "result": "PASS"
+  },
+  {
+    "name": "All six service lifecycles with explicit consent and expiry",
+    "result": "PASS"
+  },
+  {
+    "name": "Camera photo grant, review and cancel before saving",
+    "result": "PASS"
+  },
+  {
+    "name": "Address deletion removes saved checkout choice",
+    "result": "PASS"
+  }
+]

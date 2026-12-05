@@ -1,0 +1,119 @@
+{
+  "blueprint": "DBF98BA24FB75501DEC081F098F6288C47BC915FA13829B145B28ECB174BD122",
+  "blueprintMatchesSource": true,
+  "phases": 10,
+  "routes": 167,
+  "required": 165,
+  "reviewTools": 2,
+  "optional": 5,
+  "groups": 7,
+  "scenarios": 15,
+  "controls": 10,
+  "jsSyntax": [
+    "admin.js",
+    "app.js",
+    "catalog.js",
+    "education.js",
+    "learning.js",
+    "privacy.js",
+    "registry.js",
+    "store.js",
+    "ui.js"
+  ],
+  "forbidden": [],
+  "contrasts": [
+    {
+      "fg": "ink",
+      "bg": "page",
+      "ratio": 16.83,
+      "minimum": 4.5
+    },
+    {
+      "fg": "muted",
+      "bg": "subtle",
+      "ratio": 6.49,
+      "minimum": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "stage",
+      "ratio": 12.94,
+      "minimum": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "stage",
+      "ratio": 7.66,
+      "minimum": 4.5
+    },
+    {
+      "fg": "page",
+      "bg": "accent",
+      "ratio": 6.07,
+      "minimum": 4.5
+    },
+    {
+      "fg": "page",
+      "bg": "hover",
+      "ratio": 7.86,
+      "minimum": 4.5
+    },
+    {
+      "fg": "page",
+      "bg": "active",
+      "ratio": 10.55,
+      "minimum": 4.5
+    },
+    {
+      "fg": "protected",
+      "bg": "goodSurface",
+      "ratio": 6.01,
+      "minimum": 4.5
+    },
+    {
+      "fg": "warning",
+      "bg": "warnSurface",
+      "ratio": 6.69,
+      "minimum": 4.5
+    },
+    {
+      "fg": "error",
+      "bg": "errorSurface",
+      "ratio": 6.54,
+      "minimum": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "infoSurface",
+      "ratio": 8.37,
+      "minimum": 4.5
+    },
+    {
+      "fg": "focus",
+      "bg": "stage",
+      "ratio": 5.89,
+      "minimum": 3
+    },
+    {
+      "fg": "control",
+      "bg": "page",
+      "ratio": 4.56,
+      "minimum": 3
+    }
+  ],
+  "svg": [
+    "arc.svg",
+    "halo-detail.svg",
+    "halo.svg",
+    "loop.svg",
+    "orbit.svg",
+    "pebble.svg",
+    "slate.svg",
+    "wordmark.svg"
+  ],
+  "tokenMismatches": [],
+  "requiredDocuments": 18,
+  "missingFiles": [],
+  "documentationLinks": 156,
+  "brokenDocumentationLinks": []
+}

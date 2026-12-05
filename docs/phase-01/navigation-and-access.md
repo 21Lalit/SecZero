@@ -1,0 +1,11 @@
+# Navigation and access
+
+| Shell | Entry and hierarchy | Design boundary | Future enforcement |
+| --- | --- | --- | --- |
+| Store | Wordmark → home. Shop, Security Center, Labs and About in the main navigation. Search, account and bag remain visible on compact screens. Footer links reach privacy, preferences and gallery. | Guest can browse public catalogue and seeded bag. Checkout uses customer-owned fixtures. | Public query returns published products. Server budgets quantities and recomputes all amounts. |
+| Identity | Account utility opens sign-in, registration and synthetic account links. Sign-out confirmation comes from the account menu. | Fixed email and demo identity. Expired or invalid session examples use generic feedback. | Provider establishes or invalidates session. Server validates redirect and ownership. |
+| Account | Overview, profile, photo, addresses, orders and privacy are grouped in a sidebar or mobile disclosure. | Customer-owner. A single synthetic order links to the IDOR teaching case. | Check identity and object ownership for each profile, photo, address, cart and order on server and database. |
+| Education and lab | Header Labs menu and contextual feature links. Each article has a breadcrumb. Results offer evidence, remediation, retest and return to feature. | Public authored lessons and sample cases. Private future runs and evidence require run-owner or expressly privileged review. | Validate run access on every protected read. Keep published samples independent of customer records. |
+| Admin | Explicit gallery group → synthetic administrator. Its sidebar or compact menu provides twelve management pages. | No customer navigation grant. Use Design states → Denied to review the boundary. | Validate trusted role server-side per operation. Limit data returned and audit privileged changes. |
+
+A deep link is a review convenience. The preview does not authenticate visitors. Future denial responses should offer a route back and avoid disclosing another user's record. Restrict protected records even when a user guesses a URL. Keyboard navigation uses real links; the browser back button follows hash history. The gallery provides the complete route index without adding 167 links to the storefront header.

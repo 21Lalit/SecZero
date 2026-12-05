@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-labelledby="title desc">
+  <title id="title">Orbit Watch</title>
+  <desc id="desc">A round-faced watch with a brushed silver bezel, an analogue dial and a sage ribbed strap.</desc>
+  <defs>
+    <linearGradient id="steel" x2=".92" y2=".83"><stop stop-color="#f1edf8"/><stop offset=".19" stop-color="#c6c3d2"/><stop offset=".52" stop-color="#9593aa"/><stop offset=".82" stop-color="#6d6d85"/><stop offset="1" stop-color="#aba8be"/></linearGradient>
+    <linearGradient id="edge" x2=".76" y2="1"><stop stop-color="#aba9bd"/><stop offset=".26" stop-color="#73738b"/><stop offset=".67" stop-color="#424254"/><stop offset="1" stop-color="#79788d"/></linearGradient>
+    <linearGradient id="ink" x1=".1" y1=".08" x2=".82" y2="1"><stop stop-color="#666078"/><stop offset=".22" stop-color="#484358"/><stop offset=".73" stop-color="#272836"/><stop offset="1" stop-color="#171c28"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#302f43" stop-opacity=".22"/><stop offset="1" stop-color="#302f43" stop-opacity="0"/></radialGradient>
+    <linearGradient id="strap"><stop stop-color="#687d73"/><stop offset=".25" stop-color="#adc1ae"/><stop offset=".7" stop-color="#92aa96"/><stop offset="1" stop-color="#6e887a"/></linearGradient><linearGradient id="back"><stop stop-color="#385448"/><stop offset=".6" stop-color="#698474"/><stop offset="1" stop-color="#9bb09c"/></linearGradient><linearGradient id="dial" x2=".83" y2=".89"><stop stop-color="#51645d"/><stop offset=".4" stop-color="#283d36"/><stop offset="1" stop-color="#162922"/></linearGradient><pattern id="ribs" width="4" height="8" patternUnits="userSpaceOnUse"><path d="M0 1h4" stroke="#475f54" stroke-opacity=".46" stroke-width="2"/><path d="M0 4h4" stroke="#d5e3d1" stroke-opacity=".55"/></pattern>
+  </defs>
+  <ellipse cx="342" cy="479" rx="149" ry="16" fill="url(#shadow)"/>
+  <g transform="rotate(22 320 275)">
+    <path d="M266 161c4-68 13-104 40-117l44 1c20-1 46 7 52 29l-27 106z" fill="url(#back)"/>
+    <path d="M255 168c0-44 6-96 36-118 13-8 44-10 58-5-27 16-32 72-32 122z" fill="url(#strap)"/>
+    <path d="M264 151c0-26 9-66 20-85" stroke="#d9e8d6" stroke-width="2" opacity=".7" fill="none"/>
+    <path d="M264 148c3-37 11-74 25-90l37-5c-14 22-21 60-22 101z" fill="url(#ribs)"/>
+    <path d="m273 361 112-4-20 91c-6 26-22 37-52 38-25 1-48-12-50-31z" fill="url(#back)"/>
+    <path d="m269 361 75 3-16 97c-2 13-8 22-16 25-30-2-48-11-48-34z" fill="url(#strap)"/>
+    <path d="m281 374 49 1-13 75c-2 9-4 18-9 23l-32-9z" fill="url(#ribs)"/>
+    <path d="m253 155 102-6 12 44-120 4zm-2 179 123-11-16 54-86 5z" fill="url(#edge)"/>
+    <ellipse cx="330" cy="258" rx="111" ry="118" fill="url(#edge)" stroke="#6c7173" stroke-width="2"/>
+    <ellipse cx="318" cy="254" rx="108" ry="116" fill="url(#steel)"/>
+    <ellipse cx="317" cy="253" rx="96" ry="104" fill="#44484a"/>
+    <ellipse cx="315" cy="252" rx="92" ry="100" fill="url(#dial)"/>
+    <ellipse cx="315" cy="252" rx="77" ry="84" fill="none" stroke="#afbcb0" stroke-width="2.8" stroke-dasharray="1.8 6.63"/>
+    <g stroke="#e1eadd" stroke-width="4" stroke-linecap="round"><path d="m315 166 0 8m0 156 0 8m-79-86h7m144 0h7"/></g>
+    <path d="m315 252-35-31" stroke="#edf2e7" stroke-width="7" stroke-linecap="round"/>
+    <path d="m315 252 23-52" stroke="#edf2e7" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="m306 271 34-74" stroke="#eaba73" stroke-width="1.6"/><circle cx="315" cy="252" r="4.5" fill="#eec98d"/>
+    <path d="M227 240c7-42 33-73 71-84" fill="none" stroke="white" opacity=".65" stroke-width="2"/>
+    <rect x="431" y="219" width="14" height="39" rx="6" fill="url(#edge)"/><path d="m435 224 7 0m-7 6h7m-7 6h7m-7 6h7m-7 6h7" stroke="#adb3ad" stroke-width="2"/>
+  </g>
+</svg>
