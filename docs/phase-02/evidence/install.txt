@@ -1,0 +1,16 @@
+Installation record · Windows x64 / Node 24.19.0 / npm 10.2.4
+First registry metadata request inside the restricted sandbox: EACCES (exit 1).
+Approved metadata retry: next@latest = 16.5.0 (exit 0).
+Initial npm install selected deprecated eslint@9.39.5. Superseded.
+In-place transition to ESLint 10: ERESOLVE (exit 1). No peer override applied.
+Clean temporary resolution from the final root package.json:
+  npm install --package-lock-only --ignore-scripts --registry=https://registry.npmjs.org --no-fund
+  up to date, audited 253 packages
+  found 0 vulnerabilities
+  exit 0
+Copied that generated lock to the application root. Actual clean installation:
+  npm ci --registry=https://registry.npmjs.org --no-fund
+  added 183 packages, and audited 190 packages in 13m
+  found 0 vulnerabilities
+  exit 0
+Optional platform packages account for differences between the complete lock and this Windows installation.

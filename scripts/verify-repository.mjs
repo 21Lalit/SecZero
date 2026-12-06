@@ -33,12 +33,40 @@ const inspect = (file, buffer, origin) => {
 };
 for (const file of new Set([...indexed, ...untracked]))
   if (existsSync(file)) inspect(file, readFileSync(file), "working tree");
-for (const file of indexed)
-  inspect(
-    file,
-    execFileSync("git", ["show", ":" + file], { maxBuffer: 24 * 1024 * 1024 }),
-    "index",
-  );
+const objects = new Map();
+function remember(records, origin) {
+  for (const record of records.split("\0").filter(Boolean)) {
+    const tab = record.indexOf("\t");
+    const fields = record.slice(0, tab).split(" ");
+    const hash = origin === "index" ? fields[1] : fields[2];
+    const file = record.slice(tab + 1);
+    if (fields[0] === "160000") continue;
+    inspect(file, Buffer.alloc(0), origin);
+    objects.set(hash, { file, origin });
+  }
+}
+remember(git("ls-files", "--stage", "-z"), "index");
+const commits = git("rev-list", "--all").trim().split(/\r?\n/).filter(Boolean);
+for (const commit of commits)
+  remember(git("ls-tree", "-rz", commit), "history");
+const hashes = [...objects.keys()];
+for (let start = 0; start < hashes.length; start += 16) {
+  const batch = hashes.slice(start, start + 16);
+  const bytes = execFileSync("git", ["cat-file", "--batch"], {
+    input: batch.join("\n") + "\n",
+    maxBuffer: 96 * 1024 * 1024,
+  });
+  let offset = 0;
+  for (const hash of batch) {
+    const end = bytes.indexOf(10, offset);
+    const length = Number(bytes.toString("ascii", offset, end).split(" ")[2]);
+    if (!Number.isFinite(length)) throw new Error("Unreadable Git blob");
+    const { file, origin } = objects.get(hash);
+    inspect(file, bytes.subarray(end + 1, end + 1 + length), origin);
+    offset = end + length + 2;
+  }
+}
+console.log("Reachable commits checked:", commits.length);
 const baseline = JSON.parse(
   readFileSync("docs/phase-02/evidence/phase-01-hashes.json", "utf8").replace(
     /^\uFEFF/,

@@ -11,11 +11,11 @@
     "build": "node scripts/next.mjs build",
     "start": "node scripts/next.mjs start --hostname 127.0.0.1",
     "typecheck": "node scripts/next.mjs typegen && tsc --noEmit",
-    "lint": "eslint src scripts tests *.mjs *.ts --max-warnings 0",
+    "lint": "node scripts/source-check.mjs lint",
     "test:e2e": "playwright test",
     "check:supabase": "node scripts/check-supabase.mjs",
     "check:repo": "node scripts/verify-repository.mjs",
-    "format:check": "prettier --check src scripts tests *.mjs *.ts package.json tsconfig.json",
+    "format:check": "node scripts/source-check.mjs format",
     "verify": "npm run check:repo && npm run typecheck && npm run lint && npm run format:check && npm run build && npm run test:e2e"
   },
   "dependencies": {

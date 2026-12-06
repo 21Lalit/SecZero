@@ -4,6 +4,12 @@ import { spawnSync } from "node:child_process";
 import path from "node:path";
 import { parsePublicConfig } from "../../src/lib/env/public";
 
+declare global {
+  interface Window {
+    blockedDevice(name: string): Promise<void>;
+  }
+}
+
 const evidence = path.resolve("docs/phase-02/evidence");
 const screens = [
   "/",
@@ -61,9 +67,7 @@ test("T02/T03/T05/T11 production routes, navigation and privacy boundary", async
         Object.defineProperty(object, key, {
           configurable: true,
           value: () => {
-            void (
-              window as Window & { blockedDevice: (name: string) => void }
-            ).blockedDevice(key);
+            void window.blockedDevice(key);
             throw new Error("Unexpected device API");
           },
         });
