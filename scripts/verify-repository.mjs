@@ -19,13 +19,17 @@ const inspect = (file, buffer, origin) => {
     file !== ".env.example"
   )
     issues.add(origin + " path: " + file);
-  if (buffer.includes(0)) return;
-  const source = buffer.toString("utf8");
+  const wideText = buffer[0] === 0xff && buffer[1] === 0xfe;
+  if (!wideText && buffer.includes(0)) return;
+  const source = buffer.toString(wideText ? "utf16le" : "utf8");
   const patterns = [
     /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,
     /\bsb_(?:secret|publishable)_[A-Za-z0-9_-]{16,}/,
     /\beyJ[\w-]{12,}\.eyJ[\w-]{12,}\.[\w-]{12,}/,
     /\b(?:gh[pousr]_[\w]{24,}|AKIA[A-Z0-9]{16})\b/,
+    /\bgithub_pat_[A-Za-z0-9_]{22,}/,
+    /\bAuthorization\s*:\s*Bearer\s+[-A-Za-z0-9._~+/=]{16,}/i,
+    /\bsb-[a-z0-9-]+-auth-token(?:\.\d+)?=[A-Za-z0-9%._-]{16,}/i,
     /(?:https?|postgres(?:ql)?):\/\/[^\s/:@]+:[^\s/@]+@/,
   ];
   if (patterns.some((re) => re.test(source)))

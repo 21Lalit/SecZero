@@ -47,7 +47,8 @@ async function check() {
     .from("foundation_probe")
     .select("id,marker")
     .eq("id", 1)
-    .limit(2);
+    .limit(2)
+    .retry(false);
   if (error)
     throw new Error(
       "Read failed: " + classifyFailure(status) + ". Sentinel unverified.",

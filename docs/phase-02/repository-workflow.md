@@ -1,5 +1,7 @@
 # Local Git and repository workflow
 
+**During implementation** two commits became visible in this shared checkout, including `c693982` on main. The foundation process did not run add, commit, fetch or push. Leave those existing refs intact. The final hygiene command scans every reachable revision in addition to the index and working tree. The unborn-branch description below records the initial inspection.
+
 The existing repository has an unborn main branch and a remote named origin. The inspection printed only its name. Origin/main was absent locally. There were no tracked files or commits in the inherited checkout. No branch switch, ref rewrite, remote update, push or public action is part of this foundation. A first commit requires the owner's approval because it would include previously uncommitted design work.
 
 Use main for reviewed changes. Once a baseline exists, branch from it with `git switch -c phase/02-foundation` for further bounded changes. Before a local commit, inspect `git status --short`, run `npm run check:repo`, stage only the reviewed paths, inspect `git diff --cached --stat` and rerun the check against the index. Separate design provenance and framework foundation in logical commits. No develop branch is required.

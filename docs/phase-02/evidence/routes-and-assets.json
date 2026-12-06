@@ -1,0 +1,40 @@
+﻿{
+    "routes":  [
+                   "/",
+                   "/account",
+                   "/admin",
+                   "/attack-lab",
+                   "/cart",
+                   "/privacy",
+                   "/privacy-lab",
+                   "/security-center",
+                   "/shop",
+                   "/style-guide"
+               ],
+    "missingFromPhase1":  [
+
+                          ],
+    "assets":  [
+                   {
+                       "asset":  "wordmark.svg",
+                       "matchesPhase1":  true
+                   },
+                   {
+                       "asset":  "arc.svg",
+                       "matchesPhase1":  true
+                   },
+                   {
+                       "asset":  "halo.svg",
+                       "matchesPhase1":  true
+                   },
+                   {
+                       "asset":  "orbit.svg",
+                       "matchesPhase1":  true
+                   },
+                   {
+                       "asset":  "slate.svg",
+                       "matchesPhase1":  true
+                   }
+               ],
+    "blueprintSHA256":  "DBF98BA24FB75501DEC081F098F6288C47BC915FA13829B145B28ECB174BD122"
+}
