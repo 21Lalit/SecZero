@@ -1,0 +1,6 @@
+Command: npm run check:supabase
+Working directory: SecZero application root
+Exit code: 1
+
+2026-12-06T15:55:36.876Z development mode: unselected
+Configuration missing or invalid: NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY. No request sent.

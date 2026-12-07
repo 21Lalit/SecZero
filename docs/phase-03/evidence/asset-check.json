@@ -1,0 +1,52 @@
+[
+  {
+    "path": "public/brand/wordmark.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/halo.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/orbit.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/slate.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/arc.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/pebble.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/loop.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "public/images/halo-detail.svg",
+    "exists": true,
+    "matchesApprovedSource": true
+  },
+  {
+    "path": "src/app/icon.svg",
+    "exists": true,
+    "matchesApprovedSource": null
+  },
+  {
+    "path": "public/images/unavailable.svg",
+    "exists": true,
+    "matchesApprovedSource": null
+  }
+]

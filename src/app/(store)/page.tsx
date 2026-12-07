@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { LinkButton, Section } from "@/components/ui/primitives";
-import { collection, ProductCard } from "@/components/ecommerce/product-card";
+import { products, categories } from "@/features/catalogue/data";
+import { Directory } from "@/components/layout/feature-page";
+import { ProductCard } from "@/components/ecommerce/product-card";
 
 export default function Home() {
   return (
@@ -14,7 +16,7 @@ export default function Home() {
             everyday listening.
           </p>
           <div className="actions">
-            <LinkButton href="#collection">Explore the edit</LinkButton>
+            <LinkButton href="/shop">Shop the collection</LinkButton>
             <LinkButton href="/security-center" variant="secondary">
               Security Center
             </LinkButton>
@@ -36,14 +38,62 @@ export default function Home() {
         <p className="eyebrow">Featured products</p>
         <h2 id="edit-title">The everyday edit</h2>
         <p className="sub">
-          Three pieces from the illustrative collection. Shopping arrives in a
-          later phase.
+          Three pieces for your wrist, desk and daily carry. Illustrative prices
+          in INR.
         </p>
         <div className="product-grid">
-          {collection.map((p) => (
+          {products.slice(1, 4).map((p) => (
             <ProductCard key={p.name} product={p} />
           ))}
         </div>
+      </Section>
+      <Section>
+        <p className="eyebrow">Collections</p>
+        <h2>Find your everyday essentials.</h2>
+        <Directory
+          label="Shop collections"
+          items={categories.map((c) => ({
+            title: c.label,
+            href: "/shop/category/" + c.slug,
+            detail: c.description,
+          }))}
+        />
+      </Section>
+      <Section>
+        <p className="eyebrow">New arrivals</p>
+        <h2>Small additions to your setup.</h2>
+        <div className="product-grid">
+          {products
+            .slice(-3)
+            .reverse()
+            .map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+        </div>
+      </Section>
+      <Section>
+        <div className="banner stack">
+          <p className="eyebrow">Security Center</p>
+          <h2>Behind an order.</h2>
+          <p>Follow a purchase from sign-in to the ownership check.</p>
+          <LinkButton href="/security-center/tour">Preview the tour</LinkButton>
+        </div>
+        <Directory
+          label="Explore SecZero"
+          items={[
+            {
+              href: "/privacy-lab",
+              title: "Privacy & Exposure Lab",
+              detail:
+                "Explore what a permission can reveal using fictional samples.",
+            },
+            {
+              href: "/about",
+              title: "Meet the project",
+              detail: "The storefront and the people behind its design.",
+            },
+          ]}
+        />
       </Section>
     </>
   );

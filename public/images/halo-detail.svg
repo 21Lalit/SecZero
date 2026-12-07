@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-labelledby="title desc">
+  <title id="title">Halo One hinge detail</title>
+  <desc id="desc">Close view of a satin ear shell, hinge and perforated cushion.</desc>
+  <defs>
+    <linearGradient id="steel" x2=".92" y2=".83"><stop stop-color="#f1edf8"/><stop offset=".19" stop-color="#c6c3d2"/><stop offset=".52" stop-color="#9593aa"/><stop offset=".82" stop-color="#6d6d85"/><stop offset="1" stop-color="#aba8be"/></linearGradient>
+    <linearGradient id="edge" x2=".76" y2="1"><stop stop-color="#aba9bd"/><stop offset=".26" stop-color="#73738b"/><stop offset=".67" stop-color="#424254"/><stop offset="1" stop-color="#79788d"/></linearGradient>
+    <linearGradient id="ink" x1=".1" y1=".08" x2=".82" y2="1"><stop stop-color="#666078"/><stop offset=".22" stop-color="#484358"/><stop offset=".73" stop-color="#272836"/><stop offset="1" stop-color="#171c28"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#302f43" stop-opacity=".22"/><stop offset="1" stop-color="#302f43" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cover" cx=".24" cy=".08" r="1.1"><stop stop-color="#b7b3d1"/><stop offset=".38" stop-color="#918ba7"/><stop offset=".8" stop-color="#655f7b"/><stop offset="1" stop-color="#4b485e"/></radialGradient><pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse"><path d="m0 3 3-2 3 2-3 2z" fill="#191822" stroke="#97909e" stroke-width=".7"/></pattern>
+  </defs>
+  <g transform="rotate(16 326 270)">
+    <rect x="102" y="122" width="252" height="365" rx="116" fill="url(#ink)"/>
+    <rect x="111" y="125" width="214" height="357" rx="103" fill="url(#mesh)" opacity=".64"/>
+    <rect x="165" y="102" width="289" height="384" rx="132" fill="url(#edge)" stroke="#555269" stroke-width="2"/>
+    <rect x="180" y="105" width="275" height="370" rx="125" fill="url(#cover)"/>
+    <path d="M187 223c9-62 48-109 110-114 54-5 98 21 121 53" stroke="#e8e4f7" stroke-width="2.5" opacity=".78" fill="none"/>
+    <path d="m372 0 42 0-1 97-44 3z" fill="url(#steel)"/>
+    <path d="m365 94 51-3-1 29-51 4z" fill="url(#edge)"/>
+    <path d="M391 118c1 22-9 36-20 53" stroke="#4c495e" stroke-width="31" stroke-linecap="round" fill="none"/>
+    <path d="M390 118c-1 21-10 36-22 51" stroke="url(#steel)" stroke-width="21" stroke-linecap="round" fill="none"/>
+    <circle cx="368" cy="173" r="17" fill="url(#edge)" stroke="#4f4c61" stroke-width="2"/>
+    <circle cx="367" cy="172" r="10" fill="url(#steel)"/><circle cx="367" cy="172" r="4" fill="#625c73"/>
+    <path d="m262 301 24-28h30l-23 28h-31m24 0 24-28h30l-24 28z" fill="none" stroke="#e1dbea" stroke-width="3" opacity=".8" stroke-linejoin="round"/>
+    <path d="M244 452c8 4 19 7 28 9" fill="none" stroke="#484556" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="307" cy="469" r="3.2" fill="#e3dfeb"/>
+  </g>
+</svg>

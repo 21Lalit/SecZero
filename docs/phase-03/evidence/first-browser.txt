@@ -1,0 +1,90 @@
+
+> seczero@0.2.0 test:e2e
+> playwright test
+
+[WebServer] (node:27964) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 13 tests using 1 worker
+
+(node:4448) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\e2e\foundation.spec.ts:39:1 › T02/T03/T05/T11 production routes, navigation and privacy boundary (5.0s)
+  ok  2 tests\e2e\foundation.spec.ts:108:1 › T06 keyboard navigation, native dialog and five reflow widths (2.2s)
+  x   3 tests\e2e\foundation.spec.ts:152:1 › T07/T08 components, reduced motion, example states and actual 404 (1.0s)
+(node:39892) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  4 tests\e2e\foundation.spec.ts:193:1 › T07 accessibility scan of home, education and component reference (2.8s)
+  ok  5 tests\e2e\foundation.spec.ts:204:1 › T09 invalid configuration is sanitized and missing settings exit nonzero (255ms)
+  x   6 tests\e2e\phase-03.spec.ts:80:1 › P01 every inventory URL, protected boundary, preview and internal link (3.3s)
+(node:13176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  7 tests\e2e\phase-03.spec.ts:139:1 › P02 catalogue, gallery, stock, bag and mock checkout (6.0s)
+  ok  8 tests\e2e\phase-03.spec.ts:193:1 › P03 identity, photo consent, cookie choices and session boundary (1.3s)
+  ok  9 tests\e2e\phase-03.spec.ts:229:1 › P04 tour, control and fictional incident lifecycle (3.1s)
+  ok 10 tests\e2e\phase-03.spec.ts:255:1 › P05 permission, resource use, receipt and deletion are independent (3.4s)
+  ok 11 tests\e2e\phase-03.spec.ts:292:1 › P06 admin filters, sort, pagination, details and focus (747ms)
+  ok 12 tests\e2e\phase-03.spec.ts:309:1 › P07 global search, navigation and safe temporary state (999ms)
+  x  13 tests\e2e\phase-03.spec.ts:327:1 › P08 responsive reflow, screenshots and accessibility (5.0m)
+
+
+  1) tests\e2e\foundation.spec.ts:152:1 › T07/T08 components, reduced motion, example states and actual 404 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 404
+    Received: 200
+
+      185 |     .click();
+      186 |   await expect(page.getByLabel("Preview state")).toHaveValue("empty");
+    > 187 |   expect((await page.goto("/unassigned-foundation-route"))?.status()).toBe(404);
+          |                                                                       ^
+      188 |   await expect(
+      189 |     page.getByRole("heading", { name: "Page not found" }),
+      190 |   ).toBeVisible();
+        at C:\Users\lalit\OneDrive\Documents\GitHub\SecZero\tests\e2e\foundation.spec.ts:187:71
+
+    Error Context: test-results\foundation-T07-T08-compone-a3c88-ample-states-and-actual-404\error-context.md
+
+  2) tests\e2e\phase-03.spec.ts:80:1 › P01 every inventory URL, protected boundary, preview and internal link 
+
+    Error: /checkout
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 307
+    Received: 200
+
+      90 |     if (preview) {
+      91 |       const denied = await request.get(url, { maxRedirects: 0 });
+    > 92 |       expect(denied.status(), url).toBe(307);
+         |                                    ^
+      93 |       expect(
+      94 |         new URL(denied.headers().location, "http://127.0.0.1:4173").pathname,
+      95 |       ).toBe("/auth/sign-in");
+        at C:\Users\lalit\OneDrive\Documents\GitHub\SecZero\tests\e2e\phase-03.spec.ts:92:36
+
+    Error Context: test-results\phase-03-P01-every-invento-868c0-y-preview-and-internal-link\error-context.md
+
+  3) tests\e2e\phase-03.spec.ts:327:1 › P08 responsive reflow, screenshots and accessibility ───────
+
+    Test timeout of 300000ms exceeded.
+
+    Error: page.evaluate: Test timeout of 300000ms exceeded.
+
+      377 |         (width === 768 && route === "/shop")
+      378 |       ) {
+    > 379 |         const name =
+          |                 ^
+      380 |           (route.slice(1).replaceAll("/", "-") || "home") +
+      381 |           "-" +
+      382 |           width +
+        at C:\Users\lalit\OneDrive\Documents\GitHub\SecZero\tests\e2e\phase-03.spec.ts:379:17
+
+    Error Context: test-results\phase-03-P08-responsive-reflow-screenshots-and-accessibility\error-context.md
+
+  3 failed
+    tests\e2e\foundation.spec.ts:152:1 › T07/T08 components, reduced motion, example states and actual 404 
+    tests\e2e\phase-03.spec.ts:80:1 › P01 every inventory URL, protected boundary, preview and internal link 
+    tests\e2e\phase-03.spec.ts:327:1 › P08 responsive reflow, screenshots and accessibility ────────
+  10 passed (5.7m)

@@ -1,0 +1,11 @@
+local_path,source,rights,alt_text,usage,replacement
+"public/brand/wordmark.svg","design/phase-01/assets/wordmark.svg","Original SecZero project artwork","SecZero","Global header","Owner-approved licensed replacement only"
+"public/images/halo.svg","design/phase-01/assets/halo.svg","Original SecZero project artwork","Indigo mist over-ear headphones","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/orbit.svg","design/phase-01/assets/orbit.svg","Original SecZero project artwork","Sage everyday smartwatch","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/slate.svg","design/phase-01/assets/slate.svg","Original SecZero project artwork","Chalk wireless keyboard","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/arc.svg","design/phase-01/assets/arc.svg","Original SecZero project artwork","Sandstone desktop usb-c hub","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/pebble.svg","design/phase-01/assets/pebble.svg","Original SecZero project artwork","Clay portable speaker","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/loop.svg","design/phase-01/assets/loop.svg","Original SecZero project artwork","Silver foldable phone stand","Product hero, catalogue, detail or bag","Owner-approved licensed replacement only"
+"public/images/halo-detail.svg","design/phase-01/assets/halo-detail.svg","Original SecZero project artwork","Halo One ear cushion detail","Detail gallery","Owner-approved licensed replacement only"
+"src/app/icon.svg","Phase 2 original SecZero mark","Original SecZero project artwork","Decorative site icon","Browser icon","Owner-approved licensed replacement only"
+"public/images/unavailable.svg","Phase 3 original illustration","Original SecZero project artwork","Product illustration unavailable","Image error fallback","Owner-approved licensed replacement only"

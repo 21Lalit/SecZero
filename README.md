@@ -1,6 +1,6 @@
 # SecZero — Shop. Secure. Explore.
 
-SecZero is a local electronics storefront and web-security education project. This repository contains the Phase 1 prototype and the Phase 2 Next.js foundation. Start with the [Phase 2 verification report](docs/phase-02/verification-report.md) for measured results and outstanding gates.
+SecZero is a local electronics storefront and web-security education project. Phase 3 adds a browsable collection, a temporary bag, mock checkout and educational case studies to the Phase 2 foundation. The independent Supabase database-read gate from Phase 2 remains open. [Phase 3 review](docs/phase-03/README.md) · [Phase 2 verification](docs/phase-02/verification-report.md)
 
 ## Run locally
 
@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open **http://127.0.0.1:3000**. The home, educational shell and non-sensitive component reference at `/style-guide` work with blank database settings. Stop the server with Ctrl+C. To preview the production build run `npm run build`, then `npm start`. For a port conflict pass `-- --port 3100` to the dev or start script. Playwright reserves port 4173 and manages its own production server.
+Open [the local store](http://127.0.0.1:3000). Visit [the catalogue](http://127.0.0.1:3000/shop), [Security Center](http://127.0.0.1:3000/security-center), or [preview directory](http://127.0.0.1:3000/gallery) for synthetic account, admin and case records. Put an item in the bag before opening the checkout preview. Reloading clears the bag and receipt. These pages run with blank database settings. Stop the server with Ctrl+C. To preview the production build run `npm run build`, then `npm start`. For a port conflict pass `-- --port 3100` to the dev or start script. Playwright reserves port 4173 and manages its own production server.
 
 In Windows PowerShell, `npm.cmd` works when script execution policies prevent running npm.ps1. An existing Node 24 installation can be selected by placing its bin directory first on this terminal's PATH. On this machine the bundled runtime can be selected with:
 
@@ -43,4 +43,4 @@ npm run verify
 
 The browser download is needed only if a compatible Chromium browser is unavailable. To use an installed Chrome set `SECZERO_BROWSER_PATH` to its executable for the current shell. For example, on this Windows machine use `$env:SECZERO_BROWSER_PATH = 'C:\Program Files\Google\Chrome\Application\chrome.exe'`. On POSIX use `export SECZERO_BROWSER_PATH=/path/to/chrome`. The E2E command expects a production build. The aggregate verify command builds and starts its own test preview. Supabase connectivity has its own explicit gate. On a registry failure, keep TLS verification enabled and use a permitted network connection.
 
-[Phase 1 prototype](design/phase-01/index.html) · [Phase 2 documentation](docs/phase-02/README.md) · [Handoff](docs/phase-02/phase-03-handoff.md)
+[Phase 1 prototype](design/phase-01/index.html) · [Phase 2 documentation](docs/phase-02/README.md) · [Phase 3 results](docs/phase-03/verification-report.md) · [Phase 4 handoff](docs/phase-03/phase-04-handoff.md)

@@ -12,12 +12,13 @@ export function Footer() {
           <nav aria-label="Footer">
             <Link href="/security-center">Security Center</Link>
             <Link href="/privacy">Privacy</Link>
-            <Link href="/style-guide">Design reference</Link>
+            <Link href="/cookies">Cookie preferences</Link>
+            <Link href="/about">About</Link>
+            <Link href="/gallery">Preview directory</Link>
           </nav>
         </div>
         <p className="sub">
-          Local foundation preview · fictional products and illustrative INR
-          prices.
+          Demo store · fictional products and illustrative INR prices.
         </p>
       </Container>
     </footer>

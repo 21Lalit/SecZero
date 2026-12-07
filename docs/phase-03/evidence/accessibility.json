@@ -1,0 +1,34 @@
+[
+  {
+    "route": "/",
+    "violations": []
+  },
+  {
+    "route": "/shop",
+    "violations": []
+  },
+  {
+    "route": "/products/halo-one",
+    "violations": []
+  },
+  {
+    "route": "/auth/sign-in",
+    "violations": []
+  },
+  {
+    "route": "/preview/account/photo",
+    "violations": []
+  },
+  {
+    "route": "/privacy-lab/camera",
+    "violations": []
+  },
+  {
+    "route": "/attack-lab/scenarios/idor",
+    "violations": []
+  },
+  {
+    "route": "/preview/admin/security-events",
+    "violations": []
+  }
+]

@@ -1,0 +1,84 @@
+
+> seczero@0.2.0 verify
+> npm run check:repo && npm run typecheck && npm run lint && npm run format:check && npm run build && npm run test:e2e
+
+
+> seczero@0.2.0 check:repo
+> node scripts/verify-repository.mjs
+
+Reachable commits checked: 4
+Examined 152 index paths and 9 nonignored untracked files; 72 inherited hashes checked; 13 client bundles reviewed.
+PASS: no matching credential patterns or preservation failures.
+
+> seczero@0.2.0 typecheck
+> node scripts/next.mjs typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> seczero@0.2.0 lint
+> node scripts/source-check.mjs lint
+
+
+> seczero@0.2.0 format:check
+> node scripts/source-check.mjs format
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> seczero@0.2.0 build
+> node scripts/next.mjs build
+
+▲ Next.js 16.5.0 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 64ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1391ms
+  Running TypeScript ...
+  Finished TypeScript in 3.1s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/13) ...
+  Generating static pages using 11 workers (3/13) 
+  Generating static pages using 11 workers (6/13) 
+  Generating static pages using 11 workers (9/13) 
+✓ Generating static pages using 11 workers (13/13) in 482ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /account
+├ ○ /admin
+├ ○ /attack-lab
+├ ○ /cart
+├ ○ /icon.svg
+├ ○ /privacy
+├ ○ /privacy-lab
+├ ○ /security-center
+├ ○ /shop
+└ ○ /style-guide
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)  prerendered as static content
+
+
+> seczero@0.2.0 test:e2e
+> playwright test
+
+[WebServer] (node:36928) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:39840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\e2e\foundation.spec.ts:39:1 › T02/T03/T05/T11 production routes, navigation and privacy boundary (2.5s)
+  ok 2 tests\e2e\foundation.spec.ts:108:1 › T06 keyboard navigation, native dialog and five reflow widths (2.0s)
+  ok 3 tests\e2e\foundation.spec.ts:152:1 › T07/T08 components, reduced motion, example states and actual 404 (904ms)
+  ok 4 tests\e2e\foundation.spec.ts:193:1 › T07 accessibility scan of home, education and component reference (2.4s)
+  ok 5 tests\e2e\foundation.spec.ts:204:1 › T09 invalid configuration is sanitized and missing settings exit nonzero (392ms)
+
+  5 passed (36.9s)

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-labelledby="title desc">
+  <title id="title">Loop Stand</title>
+  <desc id="desc">A folded silver desktop phone stand with an oval cable opening and lavender contact pads.</desc>
+  <defs>
+    <linearGradient id="steel" x2=".92" y2=".83"><stop stop-color="#f1edf8"/><stop offset=".19" stop-color="#c6c3d2"/><stop offset=".52" stop-color="#9593aa"/><stop offset=".82" stop-color="#6d6d85"/><stop offset="1" stop-color="#aba8be"/></linearGradient>
+    <linearGradient id="edge" x2=".76" y2="1"><stop stop-color="#aba9bd"/><stop offset=".26" stop-color="#73738b"/><stop offset=".67" stop-color="#424254"/><stop offset="1" stop-color="#79788d"/></linearGradient>
+    <linearGradient id="ink" x1=".1" y1=".08" x2=".82" y2="1"><stop stop-color="#666078"/><stop offset=".22" stop-color="#484358"/><stop offset=".73" stop-color="#272836"/><stop offset="1" stop-color="#171c28"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#302f43" stop-opacity=".22"/><stop offset="1" stop-color="#302f43" stop-opacity="0"/></radialGradient>
+    
+  </defs>
+  <ellipse cx="319" cy="442" rx="179" ry="22" fill="url(#shadow)"/>
+  <path d="m230 312 24-143 50-26-25 179 150 46q10 3 10 12l-2 9-100 48q-9 4-22 0l-150-47q-8-4-4-10l5-7z" fill="url(#edge)"/>
+  <path d="m254 159 36-13-24 177 158 47-93 44-160-48 57-29z" fill="url(#steel)" stroke="#a9a6b6"/>
+  <path d="m167 373 155 46q10 4 19-1l91-43" fill="none" stroke="#e9e7f2" stroke-width="2"/>
+  <path d="m247 138 135-49q15-5 23 5l14 13q3 4 1 16l-33 196q-3 14-15 19l-143 51q-10 4-19-2l-20-14q-11-6-14-16l-8-27 17-8 15 25 25-171q3-26 22-38zm59 36c-17 5-26 17-27 31s8 18 23 12l25-10c15-5 24-17 25-30s-8-18-22-13z" fill="url(#edge)" fill-rule="evenodd" stroke="#858197"/>
+  <path d="m248 136 134-47q14-5 17 3 3 4 1 13l-32 197q-2 14-17 20l-136 48 28-206q3-23 5-28zm53 29c-17 6-27 18-28 34s9 21 25 15l25-9c16-6 26-19 27-33s-8-20-23-15z" fill="url(#steel)" fill-rule="evenodd"/>
+  <path d="m252 136 129-45q11-4 16 1" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="m217 369-17-30-12-18q-5-6-13-2l-14 6q-5 3-2 10l12 28q4 10 15 16l18 10q9 5 21 1l139-51q12-4 17-16l8-19-16-7-17 15-6 11z" fill="url(#steel)" stroke="#9794a8"/>
+  <path d="m187 323 13 19-17 6-11-18zm185-22 12 5-8 15-14-3z" fill="#8c87a5"/>
+  <path d="m251 152 124-45-2 11-124 45z" fill="#a39cb9"/>
+  <path d="m224 374 126-45" stroke="#faf8ff" stroke-width="2" stroke-linecap="round"/>
+</svg>

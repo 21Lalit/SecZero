@@ -1,0 +1,841 @@
+{
+  "destinations": 264,
+  "linkedPaths": 168,
+  "records": [
+    {
+      "url": "/",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/shop",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/shop/category/audio",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/shop/category/wearables",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/shop/category/computing",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/shop/category/mobile-accessories",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/halo-one",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/orbit-watch",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/slate-keys",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/arc-dock",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/pebble-speaker",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/products/loop-stand",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/cart",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/checkout",
+      "preview": "/preview/checkout",
+      "status": 200
+    },
+    {
+      "url": "/checkout/confirmation",
+      "preview": "/preview/checkout/confirmation",
+      "status": 200
+    },
+    {
+      "url": "/about",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/cookies",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/404",
+      "preview": "",
+      "status": 404
+    },
+    {
+      "url": "/error",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/auth/sign-in",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/auth/sign-up",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/auth/sign-out",
+      "preview": "/preview/auth/sign-out",
+      "status": 200
+    },
+    {
+      "url": "/account",
+      "preview": "/preview/account",
+      "status": 200
+    },
+    {
+      "url": "/account/profile",
+      "preview": "/preview/account/profile",
+      "status": 200
+    },
+    {
+      "url": "/account/photo",
+      "preview": "/preview/account/photo",
+      "status": 200
+    },
+    {
+      "url": "/account/addresses",
+      "preview": "/preview/account/addresses",
+      "status": 200
+    },
+    {
+      "url": "/account/orders",
+      "preview": "/preview/account/orders",
+      "status": 200
+    },
+    {
+      "url": "/account/privacy",
+      "preview": "/preview/account/privacy",
+      "status": 200
+    },
+    {
+      "url": "/account/orders/SZ-1042",
+      "preview": "/preview/account/orders/SZ-1042",
+      "status": 200
+    },
+    {
+      "url": "/security-center",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/tour",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/authentication",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/access-control",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/injection",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/browser",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/cookies",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/api",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/uploads",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/checkout",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/logging",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/security-center/controls/reference",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/camera",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/microphone",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/location",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/notifications",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/clipboard",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/screen-sharing",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/cookies",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/permissions",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/server-exposure",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/timeline",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/privacy-lab/checklist",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/injection",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/authorization",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/authentication",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/browser",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/configuration",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/commerce",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/monitoring",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/idor",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-idor",
+      "preview": "/preview/lab/results/demo-idor",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/idor",
+      "preview": "/preview/lab/impact/idor",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/idor",
+      "preview": "/preview/lab/report/idor",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/idor",
+      "preview": "/preview/lab/remediation/idor",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/idor",
+      "preview": "/preview/lab/retest/idor",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/sql-injection",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-sql-injection",
+      "preview": "/preview/lab/results/demo-sql-injection",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/sql-injection",
+      "preview": "/preview/lab/impact/sql-injection",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/sql-injection",
+      "preview": "/preview/lab/report/sql-injection",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/sql-injection",
+      "preview": "/preview/lab/remediation/sql-injection",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/sql-injection",
+      "preview": "/preview/lab/retest/sql-injection",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/stored-xss",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-stored-xss",
+      "preview": "/preview/lab/results/demo-stored-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/stored-xss",
+      "preview": "/preview/lab/impact/stored-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/stored-xss",
+      "preview": "/preview/lab/report/stored-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/stored-xss",
+      "preview": "/preview/lab/remediation/stored-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/stored-xss",
+      "preview": "/preview/lab/retest/stored-xss",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/reflected-xss",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-reflected-xss",
+      "preview": "/preview/lab/results/demo-reflected-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/reflected-xss",
+      "preview": "/preview/lab/impact/reflected-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/reflected-xss",
+      "preview": "/preview/lab/report/reflected-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/reflected-xss",
+      "preview": "/preview/lab/remediation/reflected-xss",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/reflected-xss",
+      "preview": "/preview/lab/retest/reflected-xss",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/csrf",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-csrf",
+      "preview": "/preview/lab/results/demo-csrf",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/csrf",
+      "preview": "/preview/lab/impact/csrf",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/csrf",
+      "preview": "/preview/lab/report/csrf",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/csrf",
+      "preview": "/preview/lab/remediation/csrf",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/csrf",
+      "preview": "/preview/lab/retest/csrf",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/brute-force",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-brute-force",
+      "preview": "/preview/lab/results/demo-brute-force",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/brute-force",
+      "preview": "/preview/lab/impact/brute-force",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/brute-force",
+      "preview": "/preview/lab/report/brute-force",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/brute-force",
+      "preview": "/preview/lab/remediation/brute-force",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/brute-force",
+      "preview": "/preview/lab/retest/brute-force",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/session-configuration",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-session-configuration",
+      "preview": "/preview/lab/results/demo-session-configuration",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/session-configuration",
+      "preview": "/preview/lab/impact/session-configuration",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/session-configuration",
+      "preview": "/preview/lab/report/session-configuration",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/session-configuration",
+      "preview": "/preview/lab/remediation/session-configuration",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/session-configuration",
+      "preview": "/preview/lab/retest/session-configuration",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/function-authorization",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-function-authorization",
+      "preview": "/preview/lab/results/demo-function-authorization",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/function-authorization",
+      "preview": "/preview/lab/impact/function-authorization",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/function-authorization",
+      "preview": "/preview/lab/report/function-authorization",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/function-authorization",
+      "preview": "/preview/lab/remediation/function-authorization",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/function-authorization",
+      "preview": "/preview/lab/retest/function-authorization",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/unsafe-upload",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-unsafe-upload",
+      "preview": "/preview/lab/results/demo-unsafe-upload",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/unsafe-upload",
+      "preview": "/preview/lab/impact/unsafe-upload",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/unsafe-upload",
+      "preview": "/preview/lab/report/unsafe-upload",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/unsafe-upload",
+      "preview": "/preview/lab/remediation/unsafe-upload",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/unsafe-upload",
+      "preview": "/preview/lab/retest/unsafe-upload",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/price-manipulation",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-price-manipulation",
+      "preview": "/preview/lab/results/demo-price-manipulation",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/price-manipulation",
+      "preview": "/preview/lab/impact/price-manipulation",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/price-manipulation",
+      "preview": "/preview/lab/report/price-manipulation",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/price-manipulation",
+      "preview": "/preview/lab/remediation/price-manipulation",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/price-manipulation",
+      "preview": "/preview/lab/retest/price-manipulation",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/coupon-reuse",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-coupon-reuse",
+      "preview": "/preview/lab/results/demo-coupon-reuse",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/coupon-reuse",
+      "preview": "/preview/lab/impact/coupon-reuse",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/coupon-reuse",
+      "preview": "/preview/lab/report/coupon-reuse",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/coupon-reuse",
+      "preview": "/preview/lab/remediation/coupon-reuse",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/coupon-reuse",
+      "preview": "/preview/lab/retest/coupon-reuse",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/debug-exposure",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-debug-exposure",
+      "preview": "/preview/lab/results/demo-debug-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/debug-exposure",
+      "preview": "/preview/lab/impact/debug-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/debug-exposure",
+      "preview": "/preview/lab/report/debug-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/debug-exposure",
+      "preview": "/preview/lab/remediation/debug-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/debug-exposure",
+      "preview": "/preview/lab/retest/debug-exposure",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/api-boundary",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-api-boundary",
+      "preview": "/preview/lab/results/demo-api-boundary",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/api-boundary",
+      "preview": "/preview/lab/impact/api-boundary",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/api-boundary",
+      "preview": "/preview/lab/report/api-boundary",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/api-boundary",
+      "preview": "/preview/lab/remediation/api-boundary",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/api-boundary",
+      "preview": "/preview/lab/retest/api-boundary",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/permission-exposure",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-permission-exposure",
+      "preview": "/preview/lab/results/demo-permission-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/permission-exposure",
+      "preview": "/preview/lab/impact/permission-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/permission-exposure",
+      "preview": "/preview/lab/report/permission-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/permission-exposure",
+      "preview": "/preview/lab/remediation/permission-exposure",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/permission-exposure",
+      "preview": "/preview/lab/retest/permission-exposure",
+      "status": 200
+    },
+    {
+      "url": "/attack-lab/scenarios/logging-gap",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/lab/results/demo-logging-gap",
+      "preview": "/preview/lab/results/demo-logging-gap",
+      "status": 200
+    },
+    {
+      "url": "/lab/impact/logging-gap",
+      "preview": "/preview/lab/impact/logging-gap",
+      "status": 200
+    },
+    {
+      "url": "/lab/report/logging-gap",
+      "preview": "/preview/lab/report/logging-gap",
+      "status": 200
+    },
+    {
+      "url": "/lab/remediation/logging-gap",
+      "preview": "/preview/lab/remediation/logging-gap",
+      "status": 200
+    },
+    {
+      "url": "/lab/retest/logging-gap",
+      "preview": "/preview/lab/retest/logging-gap",
+      "status": 200
+    },
+    {
+      "url": "/admin",
+      "preview": "/preview/admin",
+      "status": 200
+    },
+    {
+      "url": "/admin/products",
+      "preview": "/preview/admin/products",
+      "status": 200
+    },
+    {
+      "url": "/admin/categories",
+      "preview": "/preview/admin/categories",
+      "status": 200
+    },
+    {
+      "url": "/admin/inventory",
+      "preview": "/preview/admin/inventory",
+      "status": 200
+    },
+    {
+      "url": "/admin/orders",
+      "preview": "/preview/admin/orders",
+      "status": 200
+    },
+    {
+      "url": "/admin/users",
+      "preview": "/preview/admin/users",
+      "status": 200
+    },
+    {
+      "url": "/admin/security-events",
+      "preview": "/preview/admin/security-events",
+      "status": 200
+    },
+    {
+      "url": "/admin/analytics",
+      "preview": "/preview/admin/analytics",
+      "status": 200
+    },
+    {
+      "url": "/admin/privacy-analytics",
+      "preview": "/preview/admin/privacy-analytics",
+      "status": 200
+    },
+    {
+      "url": "/admin/remediation",
+      "preview": "/preview/admin/remediation",
+      "status": 200
+    },
+    {
+      "url": "/admin/scenarios",
+      "preview": "/preview/admin/scenarios",
+      "status": 200
+    },
+    {
+      "url": "/admin/audit-log",
+      "preview": "/preview/admin/audit-log",
+      "status": 200
+    },
+    {
+      "url": "/gallery",
+      "preview": "",
+      "status": 200
+    },
+    {
+      "url": "/style-guide",
+      "preview": "",
+      "status": 200
+    }
+  ]
+}

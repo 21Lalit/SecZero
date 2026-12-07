@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 540" role="img" aria-labelledby="title desc">
+  <title id="title">Pebble speaker</title>
+  <desc id="desc">A compact terracotta fabric speaker with a slim woven carry loop and recessed controls.</desc>
+  <defs>
+    <linearGradient id="steel" x2=".92" y2=".83"><stop stop-color="#f1edf8"/><stop offset=".19" stop-color="#c6c3d2"/><stop offset=".52" stop-color="#9593aa"/><stop offset=".82" stop-color="#6d6d85"/><stop offset="1" stop-color="#aba8be"/></linearGradient>
+    <linearGradient id="edge" x2=".76" y2="1"><stop stop-color="#aba9bd"/><stop offset=".26" stop-color="#73738b"/><stop offset=".67" stop-color="#424254"/><stop offset="1" stop-color="#79788d"/></linearGradient>
+    <linearGradient id="ink" x1=".1" y1=".08" x2=".82" y2="1"><stop stop-color="#666078"/><stop offset=".22" stop-color="#484358"/><stop offset=".73" stop-color="#272836"/><stop offset="1" stop-color="#171c28"/></linearGradient>
+    <radialGradient id="shadow"><stop stop-color="#302f43" stop-opacity=".22"/><stop offset="1" stop-color="#302f43" stop-opacity="0"/></radialGradient>
+    <linearGradient id="cloth" x2=".86" y2=".8"><stop stop-color="#edc9a8"/><stop offset=".25" stop-color="#dbb092"/><stop offset=".68" stop-color="#c58e76"/><stop offset="1" stop-color="#a57060"/></linearGradient><linearGradient id="rubber" x2=".86" y2="1"><stop stop-color="#c99a82"/><stop offset=".6" stop-color="#946b61"/><stop offset="1" stop-color="#694c47"/></linearGradient><pattern id="knit" width="6" height="7" patternUnits="userSpaceOnUse"><path d="m0 0 3 4 3-4m-6 4 3 3 3-3" fill="none" stroke="#7e594e" stroke-width="1.5"/><path d="m0 1 3 4 3-4" stroke="#eec8a4" stroke-width="1.1" fill="none"/></pattern>
+  </defs>
+  <ellipse cx="313" cy="444" rx="158" ry="24" fill="url(#shadow)"/>
+  <g transform="rotate(-8 321 272)">
+    <path d="M416 193c32-38 77-95 52-117-26-22-53 41-64 99" fill="none" stroke="#8f635b" stroke-width="17"/>
+    <path d="M416 190c32-38 76-92 51-114-26-22-53 41-64 99" fill="none" stroke="#e3b39a" stroke-width="8" stroke-dasharray="2 2.5"/>
+    <rect x="184" y="173" width="270" height="251" rx="80" fill="url(#rubber)" stroke="#84594f" stroke-width="2"/>
+    <rect x="177" y="151" width="270" height="255" rx="82" fill="url(#cloth)" stroke="#986e5d" stroke-width="2"/>
+    <rect x="180" y="154" width="264" height="246" rx="80" fill="url(#knit)" opacity=".8"/>
+    <path d="M183 272v-27c0-47 24-79 63-87m-62 144c2 57 28 88 70 94" stroke="#e7bc9e" stroke-width="2" fill="none" opacity=".78"/>
+    <rect x="240" y="144" width="111" height="19" rx="9.5" fill="url(#rubber)" stroke="#95695f"/>
+    <path d="M256 154h9m12 0h9m-4-4v8m16-4h11m10 0h9" stroke="#e5c2af" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="276" y="316" width="67" height="37" rx="17" fill="#93685b" stroke="#d0a087" stroke-width="1.4"/>
+    <path d="m292 337 8-9h12l-8 9zm8 0 8-9h12l-8 9z" fill="none" stroke="#eed3bb" stroke-width="1.2"/>
+  </g>
+</svg>

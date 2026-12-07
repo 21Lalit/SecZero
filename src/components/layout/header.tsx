@@ -1,17 +1,22 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { useCart } from "@/features/cart/state";
+import { useRouter, usePathname } from "next/navigation";
 import { primary, utility } from "@/config/navigation";
 import { Dialog } from "@/components/ui/dialog";
 
 export function Header() {
   const path = usePathname();
+  const router = useRouter();
+  const { count } = useCart();
   const links = primary.map(({ href, label }) => (
     <Link
       key={href}
       href={href}
-      aria-current={path === href ? "page" : undefined}
+      aria-current={
+        path === href || path.startsWith(href + "/") ? "page" : undefined
+      }
     >
       {label}
     </Link>
@@ -32,14 +37,38 @@ export function Header() {
           {links}
         </nav>
         <div className="tools">
+          <Dialog title="Search the catalogue" trigger="Search" compact={false}>
+            <form
+              className="stack"
+              onSubmit={(e) => {
+                e.preventDefault();
+                const query = String(
+                  new FormData(e.currentTarget).get("q") || "",
+                ).trim();
+                e.currentTarget.closest("dialog")?.close();
+                router.push(
+                  "/shop" + (query ? "?q=" + encodeURIComponent(query) : ""),
+                );
+              }}
+            >
+              <label htmlFor="global-query">Product or collection</label>
+              <input id="global-query" name="q" type="search" maxLength={100} />
+              <button className="action primary">Search products</button>
+            </form>
+          </Dialog>
           <nav aria-label="Store utilities">
             {utility.map(({ href, label }) => (
               <Link
                 key={href}
                 href={href}
-                aria-current={path === href ? "page" : undefined}
+                aria-current={
+                  path === href || path.startsWith(href + "/")
+                    ? "page"
+                    : undefined
+                }
               >
                 {label}
+                {href === "/cart" && count > 0 ? " (" + count + ")" : ""}
               </Link>
             ))}
           </nav>

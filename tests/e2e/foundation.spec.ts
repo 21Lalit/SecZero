@@ -10,7 +10,9 @@ declare global {
   }
 }
 
-const evidence = path.resolve("docs/phase-02/evidence");
+const evidence = path.resolve(
+  process.env.SECZERO_EVIDENCE_DIR || "test-results/foundation",
+);
 const screens = [
   "/",
   "/shop",
@@ -26,7 +28,12 @@ const screens = [
 async function capture(page: Page, name: string) {
   await page.evaluate(async () => {
     await document.fonts.ready;
-    await Promise.all([...document.images].map((image) => image.decode()));
+    await Promise.all(
+      [...document.images].map((image) => {
+        image.loading = "eager";
+        return image.decode();
+      }),
+    );
   });
   await page.screenshot({
     path: path.join(evidence, name + ".png"),

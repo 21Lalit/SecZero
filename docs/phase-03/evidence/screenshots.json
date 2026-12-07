@@ -1,0 +1,224 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "height": 844,
+    "image": "home-390.png"
+  },
+  {
+    "route": "/shop",
+    "width": 390,
+    "height": 844,
+    "image": "shop-390.png"
+  },
+  {
+    "route": "/products/halo-one",
+    "width": 390,
+    "height": 844,
+    "image": "products-halo-one-390.png"
+  },
+  {
+    "route": "/cart",
+    "width": 390,
+    "height": 844,
+    "image": "cart-390.png"
+  },
+  {
+    "route": "/preview/checkout",
+    "width": 390,
+    "height": 844,
+    "image": "preview-checkout-390.png"
+  },
+  {
+    "route": "/auth/sign-in",
+    "width": 390,
+    "height": 844,
+    "image": "auth-sign-in-390.png"
+  },
+  {
+    "route": "/preview/account",
+    "width": 390,
+    "height": 844,
+    "image": "preview-account-390.png"
+  },
+  {
+    "route": "/about",
+    "width": 390,
+    "height": 844,
+    "image": "about-390.png"
+  },
+  {
+    "route": "/security-center",
+    "width": 390,
+    "height": 844,
+    "image": "security-center-390.png"
+  },
+  {
+    "route": "/privacy-lab/camera",
+    "width": 390,
+    "height": 844,
+    "image": "privacy-lab-camera-390.png"
+  },
+  {
+    "route": "/privacy-lab/camera",
+    "width": 390,
+    "height": 844,
+    "image": "privacy-lab-camera-390-detail.png"
+  },
+  {
+    "route": "/attack-lab",
+    "width": 390,
+    "height": 844,
+    "image": "attack-lab-390.png"
+  },
+  {
+    "route": "/attack-lab/scenarios/idor",
+    "width": 390,
+    "height": 844,
+    "image": "attack-lab-scenarios-idor-390.png"
+  },
+  {
+    "route": "/preview/lab/impact/idor",
+    "width": 390,
+    "height": 844,
+    "image": "preview-lab-impact-idor-390.png"
+  },
+  {
+    "route": "/preview/lab/remediation/idor",
+    "width": 390,
+    "height": 844,
+    "image": "preview-lab-remediation-idor-390.png"
+  },
+  {
+    "route": "/preview/admin",
+    "width": 390,
+    "height": 844,
+    "image": "preview-admin-390.png"
+  },
+  {
+    "route": "/preview/admin/security-events",
+    "width": 390,
+    "height": 844,
+    "image": "preview-admin-security-events-390.png"
+  },
+  {
+    "route": "/preview/admin/security-events",
+    "width": 390,
+    "height": 844,
+    "image": "preview-admin-security-events-390-detail.png"
+  },
+  {
+    "route": "/shop",
+    "width": 768,
+    "height": 960,
+    "image": "shop-768.png"
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "height": 960,
+    "image": "home-1440.png"
+  },
+  {
+    "route": "/shop",
+    "width": 1440,
+    "height": 960,
+    "image": "shop-1440.png"
+  },
+  {
+    "route": "/products/halo-one",
+    "width": 1440,
+    "height": 960,
+    "image": "products-halo-one-1440.png"
+  },
+  {
+    "route": "/cart",
+    "width": 1440,
+    "height": 960,
+    "image": "cart-1440.png"
+  },
+  {
+    "route": "/preview/checkout",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-checkout-1440.png"
+  },
+  {
+    "route": "/auth/sign-in",
+    "width": 1440,
+    "height": 960,
+    "image": "auth-sign-in-1440.png"
+  },
+  {
+    "route": "/preview/account",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-account-1440.png"
+  },
+  {
+    "route": "/about",
+    "width": 1440,
+    "height": 960,
+    "image": "about-1440.png"
+  },
+  {
+    "route": "/security-center",
+    "width": 1440,
+    "height": 960,
+    "image": "security-center-1440.png"
+  },
+  {
+    "route": "/privacy-lab/camera",
+    "width": 1440,
+    "height": 960,
+    "image": "privacy-lab-camera-1440.png"
+  },
+  {
+    "route": "/privacy-lab/camera",
+    "width": 1440,
+    "height": 960,
+    "image": "privacy-lab-camera-1440-detail.png"
+  },
+  {
+    "route": "/attack-lab",
+    "width": 1440,
+    "height": 960,
+    "image": "attack-lab-1440.png"
+  },
+  {
+    "route": "/attack-lab/scenarios/idor",
+    "width": 1440,
+    "height": 960,
+    "image": "attack-lab-scenarios-idor-1440.png"
+  },
+  {
+    "route": "/preview/lab/impact/idor",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-lab-impact-idor-1440.png"
+  },
+  {
+    "route": "/preview/lab/remediation/idor",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-lab-remediation-idor-1440.png"
+  },
+  {
+    "route": "/preview/admin",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-admin-1440.png"
+  },
+  {
+    "route": "/preview/admin/security-events",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-admin-security-events-1440.png"
+  },
+  {
+    "route": "/preview/admin/security-events",
+    "width": 1440,
+    "height": 960,
+    "image": "preview-admin-security-events-1440-detail.png"
+  }
+]

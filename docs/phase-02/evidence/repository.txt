@@ -1,0 +1,7 @@
+
+> seczero@0.2.0 check:repo
+> node scripts/verify-repository.mjs
+
+Reachable commits checked: 4
+Examined 152 index paths and 7 nonignored untracked files; 72 inherited hashes checked; 13 client bundles reviewed.
+PASS: no matching credential patterns or preservation failures.

@@ -1,12 +1,27 @@
-import { FoundationShell } from "@/components/layout/foundation-shell";
-export const metadata = { title: "Privacy" };
+import { FeaturePage, Directory } from "@/components/layout/feature-page";
 export default function Page() {
   return (
-    <FoundationShell
-      title="Privacy"
-      description="SecZero’s local foundation uses fictional products and local artwork."
-      phase="Policy draft pending owner review"
-      access="This preview provides no sign-in or upload form. Policy text and retention choices require owner review before data collection."
-    />
+    <FeaturePage
+      eyebrow="Draft privacy explanation"
+      title="Your choices at SecZero."
+      intro="The local storefront uses fictional catalogue and order data."
+    >
+      <h2>What this preview keeps</h2>
+      <p>
+        Bag items, checkout choices and preference examples live in this tab’s
+        memory. Reload the page to clear them. The privacy lessons use authored
+        examples.
+      </p>
+      <Directory
+        label="Privacy choices"
+        items={[
+          { title: "Cookie preferences", href: "/cookies" },
+          {
+            title: "Explore data retention",
+            href: "/privacy-lab/server-exposure",
+          },
+        ]}
+      />
+    </FeaturePage>
   );
 }

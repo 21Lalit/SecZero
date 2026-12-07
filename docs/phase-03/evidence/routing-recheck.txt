@@ -1,0 +1,161 @@
+
+> seczero@0.2.0 verify
+> npm run check:repo && npm run typecheck && npm run lint && npm run format:check && npm run build && npm run test:e2e
+
+
+> seczero@0.2.0 check:repo
+> node scripts/verify-repository.mjs
+
+Reachable commits checked: 4
+Examined 152 index paths and 71 nonignored untracked files; 72 inherited hashes checked; 21 client bundles reviewed.
+PASS: no matching credential patterns or preservation failures.
+
+> seczero@0.2.0 typecheck
+> node scripts/next.mjs typegen && tsc --noEmit
+
+Generating route types...
+✓ Types generated successfully
+
+> seczero@0.2.0 lint
+> node scripts/source-check.mjs lint
+
+
+> seczero@0.2.0 format:check
+> node scripts/source-check.mjs format
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> seczero@0.2.0 build
+> node scripts/next.mjs build
+
+▲ Next.js 16.5.0 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 927ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 57s
+  Running TypeScript ...
+  Finished TypeScript in 21.0s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/171) ...
+  Generating static pages using 11 workers (42/171) 
+  Generating static pages using 11 workers (85/171) 
+  Generating static pages using 11 workers (128/171) 
+✓ Generating static pages using 11 workers (171/171) in 41s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /account
+├ ○ /admin
+├ ○ /attack-lab
+├   /attack-lab/[slug]
+│ ├ ● /attack-lab/injection
+│ ├ ● /attack-lab/authorization
+│ ├ ● /attack-lab/authentication
+│ └ ● [+4 more paths]
+├   /attack-lab/scenarios/[slug]
+│ ├ ● /attack-lab/scenarios/idor
+│ ├ ● /attack-lab/scenarios/sql-injection
+│ ├ ● /attack-lab/scenarios/stored-xss
+│ └ ● [+12 more paths]
+├ ○ /auth/sign-in
+├ ○ /auth/sign-up
+├ ○ /cart
+├ ○ /cookies
+├ ○ /error
+├ ○ /gallery
+├ ○ /icon.svg
+├ ○ /lab/impact
+├   /preview/[...segments]
+│ ├ ● /preview/checkout
+│ ├ ● /preview/checkout/confirmation
+│ ├ ● /preview/auth/sign-out
+│ └ ● [+94 more paths]
+├ ○ /privacy
+├ ○ /privacy-lab
+├   /privacy-lab/[slug]
+│ ├ ● /privacy-lab/camera
+│ ├ ● /privacy-lab/microphone
+│ ├ ● /privacy-lab/location
+│ └ ● [+8 more paths]
+├   /products/[slug]
+│ ├ ● /products/halo-one
+│ ├ ● /products/orbit-watch
+│ ├ ● /products/slate-keys
+│ └ ● [+3 more paths]
+├ ○ /security-center
+├   /security-center/controls/[slug]
+│ ├ ● /security-center/controls/authentication
+│ ├ ● /security-center/controls/access-control
+│ ├ ● /security-center/controls/injection
+│ └ ● [+7 more paths]
+├ ○ /security-center/tour
+├ ○ /shop
+├   /shop/category/[slug]
+│ ├ ● /shop/category/audio
+│ ├ ● /shop/category/wearables
+│ ├ ● /shop/category/computing
+│ └ ● /shop/category/mobile-accessories
+└ ○ /style-guide
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses generateStaticParams)
+
+
+> seczero@0.2.0 test:e2e
+> playwright test
+
+[WebServer] (node:9728) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 13 tests using 1 worker
+
+(node:17224) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  x   1 tests\e2e\foundation.spec.ts:39:1 › T02/T03/T05/T11 production routes, navigation and privacy boundary (32.1s)
+(node:36672) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 tests\e2e\foundation.spec.ts:108:1 › T06 keyboard navigation, native dialog and five reflow widths (4.0s)
+  ok  3 tests\e2e\foundation.spec.ts:152:1 › T07/T08 components, reduced motion, example states and actual 404 (1.1s)
+  ok  4 tests\e2e\foundation.spec.ts:193:1 › T07 accessibility scan of home, education and component reference (2.8s)
+  ok  5 tests\e2e\foundation.spec.ts:204:1 › T09 invalid configuration is sanitized and missing settings exit nonzero (2.7s)
+  ok  6 tests\e2e\phase-03.spec.ts:80:1 › P01 every inventory URL, protected boundary, preview and internal link (2.1m)
+  ok  7 tests\e2e\phase-03.spec.ts:139:1 › P02 catalogue, gallery, stock, bag and mock checkout (6.7s)
+  ok  8 tests\e2e\phase-03.spec.ts:193:1 › P03 identity, photo consent, cookie choices and session boundary (2.3s)
+  ok  9 tests\e2e\phase-03.spec.ts:229:1 › P04 tour, control and fictional incident lifecycle (2.9s)
+  ok 10 tests\e2e\phase-03.spec.ts:255:1 › P05 permission, resource use, receipt and deletion are independent (6.1s)
+  ok 11 tests\e2e\phase-03.spec.ts:292:1 › P06 admin filters, sort, pagination, details and focus (1.1s)
+  ok 12 tests\e2e\phase-03.spec.ts:309:1 › P07 global search, navigation and safe temporary state (1.6s)
+  ok 13 tests\e2e\phase-03.spec.ts:327:1 › P08 responsive reflow, screenshots and accessibility (1.3m)
+
+
+  1) tests\e2e\foundation.spec.ts:39:1 › T02/T03/T05/T11 production routes, navigation and privacy boundary 
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.goto: Test timeout of 30000ms exceeded.
+    Call log:
+      - navigating to "http://127.0.0.1:4173/style-guide", waiting until "load"
+
+
+      84 |   });
+      85 |   for (const route of screens) {
+    > 86 |     expect((await page.goto(route))?.status()).toBe(200);
+         |                        ^
+      87 |     await expect(page.locator("h1")).toHaveCount(1);
+      88 |   }
+      89 |   await page.goto("/");
+        at C:\Users\lalit\OneDrive\Documents\GitHub\SecZero\tests\e2e\foundation.spec.ts:86:24
+
+    Error Context: test-results\foundation-T02-T03-T05-T11-ba903-gation-and-privacy-boundary\error-context.md
+
+  1 failed
+    tests\e2e\foundation.spec.ts:39:1 › T02/T03/T05/T11 production routes, navigation and privacy boundary 
+  12 passed (8.5m)

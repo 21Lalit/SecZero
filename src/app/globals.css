@@ -1,5 +1,6 @@
 @import "tailwindcss" source(none);
 @import "../../design/phase-01/tokens.css";
+@import "./features.css";
 @source "../";
 @theme inline {
   --color-canvas: var(--color-page);

@@ -1,0 +1,57 @@
+
+> seczero@0.2.0 build
+> node scripts/next.mjs build
+
+▲ Next.js 16.5.0 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 76ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 4.1s
+  Running TypeScript ...
+  Finished TypeScript in 4.5s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/22) ...
+  Generating static pages using 11 workers (5/22) 
+  Generating static pages using 11 workers (10/22) 
+  Generating static pages using 11 workers (16/22) 
+✓ Generating static pages using 11 workers (22/22) in 989ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /[...protected]
+├ ○ /404
+├ ○ /about
+├ ○ /account
+├ ○ /admin
+├ ○ /attack-lab
+├ ƒ /attack-lab/[slug]
+├ ƒ /attack-lab/scenarios/[slug]
+├ ○ /auth/sign-in
+├ ○ /auth/sign-up
+├ ○ /cart
+├ ○ /cookies
+├ ○ /error
+├ ○ /gallery
+├ ○ /icon.svg
+├ ○ /lab/impact
+├ ƒ /preview/[...segments]
+├ ○ /privacy
+├ ○ /privacy-lab
+├ ƒ /privacy-lab/[slug]
+├ ƒ /products/[slug]
+├ ○ /security-center
+├ ƒ /security-center/controls/[slug]
+├ ○ /security-center/tour
+├ ○ /shop
+├ ƒ /shop/category/[slug]
+└ ○ /style-guide
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

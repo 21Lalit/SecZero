@@ -1,0 +1,56 @@
+[
+  {
+    "key": "Tab",
+    "focus": "Skip to content",
+    "outline": "solid",
+    "modal": false
+  },
+  {
+    "key": "Tab",
+    "focus": "SecZero home",
+    "outline": "solid",
+    "modal": false
+  },
+  {
+    "key": "Tab",
+    "focus": "Account",
+    "outline": "solid",
+    "modal": false
+  },
+  {
+    "key": "Tab",
+    "focus": "Bag",
+    "outline": "solid",
+    "modal": false
+  },
+  {
+    "key": "Tab",
+    "focus": "Open navigation",
+    "outline": "solid",
+    "modal": false
+  },
+  {
+    "key": "Enter",
+    "focus": "Close",
+    "outline": "solid",
+    "modal": true
+  },
+  {
+    "key": "Tab",
+    "focus": "Shop",
+    "outline": "solid",
+    "modal": true
+  },
+  {
+    "key": "Tab",
+    "focus": "Security Center",
+    "outline": "solid",
+    "modal": true
+  },
+  {
+    "key": "Escape",
+    "focus": "Open navigation",
+    "outline": "solid",
+    "modal": false
+  }
+]

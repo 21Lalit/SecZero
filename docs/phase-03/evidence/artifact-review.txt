@@ -1,0 +1,8 @@
+Review date: 7 December 2026
+Relative Markdown links checked: 87
+Traceability records checked (artifact and evidence columns): 31
+Route inventory records reconciled against original CSV: 172
+Production destinations reported by P01: 264
+Screenshot manifest files checked: 33
+Axe result pages: 8
+Missing or mismatched references: 0

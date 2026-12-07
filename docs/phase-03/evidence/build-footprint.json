@@ -1,0 +1,9 @@
+{
+  "buildIdPresent": true,
+  "localProductSvgCount": 8,
+  "totalLocalProductSvgBytes": 39732.0,
+  "largestLocalProductSvgBytes": 18346.0,
+  "allBuildJsChunkCount": 18,
+  "allBuildJsBytesOnDisk": 706735.0,
+  "note": "On-disk build and image sizes. Individual routes load a subset."
+}

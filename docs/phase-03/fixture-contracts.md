@@ -1,0 +1,12 @@
+# Fixture contracts
+
+| Contract and source | Relationships and validation | Future authority |
+| --- | --- | --- |
+| [Category and Product](../../src/features/catalogue/data.ts) | Six stable product IDs and slugs, four category slugs, art, finish, description, specifications, stock, related IDs, deterministic introduction dates. Price is integer paise. | Published catalogue, validated availability and licensed media. |
+| [CartLine and Receipt](../../src/features/cart/state.tsx) | A line holds an approved product ID and a positive bounded integer quantity. Quantities clamp to fixture stock. Zero removes a line. Confirmation snapshots lines in memory then clears the bag. | Revalidate product, stock and quantity per request. |
+| [Totals](../../src/features/catalogue/data.ts) | Subtotal is quantity × unit price, rounded 5% illustrative tax and ₹99 delivery below ₹5,000 for a nonempty bag. A single en-IN INR formatter serves all views. | Server-calculated integer totals, transaction and inventory checks. |
+| [AddressPreview and OrderPreview](../../src/features/account/data.ts) | Studio 04 in Demo City and SZ-1042 are fixed fixtures. Order lines snapshot prices and use UTC date display. A transient checkout receipt has its own DEMO-LOCAL reference. | Customer-owned address and immutable line snapshots. |
+| [SecurityControl and Scenario](../../src/features/education/data.ts) | 10 control slugs, 7 group keys and 15 cases. Each case refers to a control, feature, cause, evidence, potential effect, remedy and anticipated secure outcome. | Reviewed versioned editorial data and later verified outcomes. |
+| [PermissionPreview](../../src/features/privacy/data.ts) | Each service specifies its subject, contextual purpose, alternative and proposed sample. Component-local state separates permission, active use, receipt and retention. | Explicit consent, browser lifecycle and actual server receipts in later phases. |
+| [Run records](../../src/features/education/pages.tsx) | One demo-prefixed run ID per case. Sample request metadata and redacted evidence carry SIMULATED provenance. No runtime request metadata is inspected. | Authorized private run, evidence provenance, expiry and deletion. |
+| [DashboardFixture](../../src/features/admin/dashboard.tsx) | Stable row ID, label, status, detail and optional case link. Counts, distribution and paging derive from the selected fixture rows. | Authorized administrative queries and auditable metrics. |

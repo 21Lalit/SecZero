@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { protectedRoutes } from "./src/config/review-routes.ts";
 import { parsePublicConfig } from "./src/lib/env/public.ts";
 
 const settings = parsePublicConfig(
@@ -12,6 +13,13 @@ if (!settings.ok) {
 }
 const config: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return Array.from(protectedRoutes, (source) => ({
+      source,
+      destination: "/auth/sign-in?next=" + encodeURIComponent(source),
+      permanent: false,
+    }));
+  },
   devIndicators: false,
   turbopack: { root: process.cwd() },
 };

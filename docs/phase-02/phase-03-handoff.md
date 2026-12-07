@@ -1,6 +1,6 @@
 # Phase 3 handoff
 
-Use the [verification report](verification-report.md) and [acceptance checklist](acceptance-checklist.md) first. The independent Supabase gate must pass and the owner must approve progression before Phase 3 starts.
+Phase 2 has 12 passing acceptance criteria and one blocker. All five production browser tests passed. A06 still needs an authorized development database, the reviewed sentinel fixture and a successful publishable-key read. Record the successful command and update the checklist before seeking owner approval for Phase 3. [Verification report](verification-report.md) · [Acceptance checklist](acceptance-checklist.md) · [Database setup](environment-and-supabase.md)
 
 1. Map new page work to [the inherited route projection](route-foundation.md). Add server component pages inside the matching route group. Avoid a second page for the same public path. Reuse the shared root, education layout and storefront container.
 2. Compose PageIntro, Breadcrumbs, Section, Card and Stack styles from `src/components/ui/primitives.tsx`. Use LinkButton for destinations and Button for actions. For example, `<LinkButton href="/shop" variant="secondary">Shop</LinkButton>`. Put interactive state in a small client component and associate validation feedback with its field.
